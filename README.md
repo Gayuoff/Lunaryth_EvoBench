@@ -2,7 +2,7 @@
 
 [![ci](https://github.com/dineshkannan2311/Lunaryth_EvoBench/actions/workflows/ci.yml/badge.svg)](https://github.com/dineshkannan2311/Lunaryth_EvoBench/actions/workflows/ci.yml)
 
-Team Lunaryth · Innodata AI Hackathon · Track 1: Coding Task Factory
+Team Lunaryth · Innodata AI Hackathon · Track 1: Coding Task Factory · My part: architecture, task generation and agent visualisation.
 
 **[Video](https://drive.google.com/file/d/1EyD2cquCxqUpCMZJvGZPt7AVMdQ1oQO_/view?usp=sharing)** ·
 **[Live replay](https://dineshkannan2311.github.io/Lunaryth_EvoBench/)** ·
